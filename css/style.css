@@ -1,0 +1,25 @@
+h1 {
+    background-color: salmon;
+    color: darkmagenta;
+    text-transform: uppercase;
+    text-decoration: underline;
+    text-align: center;
+}
+
+.calibrating 
+{
+    text-align: center;
+    align-items: center;
+}
+
+summary {
+    color: orange;
+    background-color: black;
+    padding: 40px;
+}
+
+hr {
+    width: 70px;
+    height: 20px;
+    border: dashed;
+}
